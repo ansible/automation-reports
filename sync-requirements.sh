@@ -25,8 +25,8 @@ for arg in "$@"; do
 done
 # Generate build requirements from pinned requirements
 echo "Generating requirements-build.txt..."
-UPGRADE_FLAG=""
-if [ "${NO_UPGRADE:-}" = "1" ]; then
+UPGRADE_FLAG="--upgrade"
+if [ "${SKIP_UPGRADE:-}" = "1" ]; then
     UPGRADE_FLAG="--no-upgrade"
 fi
 pip-compile --generate-hashes --output-file=requirements-build.txt --allow-unsafe $UPGRADE_FLAG requirements-pinned.txt
