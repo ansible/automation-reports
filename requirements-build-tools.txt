@@ -526,9 +526,9 @@ cython==3.3.2 \
     --hash=sha256:f7efcadf660ab16198fd1573fd17214a506e9d45af2c69ab6fce46354efccbc0 \
     --hash=sha256:f87d479106fa67bf06808ae80e6c02eefa0e0ebf597e42e6a8653b038372d18f
     # via pyyaml
-distlib==0.4.4 \
-    --hash=sha256:ca4175b4ac7f71223cc30ed7248c45d2b38c2439d8ee6e498ab67ed63cf3508d \
-    --hash=sha256:cf09d55b1e85a89576b036aeb71550bfd68320f3f21761ca329eadadad918638
+distlib==0.4.5 \
+    --hash=sha256:0e40821787eb8831fad1a5a240bc1492f4b206dac47b2f6307576109a6539020 \
+    --hash=sha256:5ecb9de421959c555a9c322614685c4584c5875030047663ae54042ffca80a61
     # via virtualenv
 docutils==0.23.1 \
     --hash=sha256:08633ce67a7bf227823a363043f0b0e7b6d731e473276349f3a44f5cba39b0e4 \
@@ -611,9 +611,9 @@ fastjsonschema==2.22.3 \
     --hash=sha256:8330c91b027dcf941efcb7b1f0998515ff95d177ea15bbabdfe8671965620901 \
     --hash=sha256:f670b443830b75aca3f00b75949efa20f4b2a80302ec7a21505c28dd54cffd43
     # via poetry
-filelock==4.4.1 \
-    --hash=sha256:ad75cb203ffab4d77b81f1f11fa50bde1000738861b75e86aa28e101c2616e97 \
-    --hash=sha256:d56f9fd017c8ca443c70e44615f6c7f02d7396d302520ea9f8af01ce646fc28b
+filelock==4.5.0 \
+    --hash=sha256:1b2ac1aef79147ee7493314a3e2699cf5d84987f18880b3fd6454fbd16c65a7b \
+    --hash=sha256:a8ddb01559ffd4c9c946fca85ab44e6f02510d6274b95a6a6c465644b953fa36
     # via
     #   cachecontrol
     #   python-discovery
@@ -1140,9 +1140,9 @@ pbr==7.1.3 \
     --hash=sha256:6583e878a1d97cb135fdc509811f31b9235905cde8d4dacd3dbadf9efc45d745 \
     --hash=sha256:9a4a85b84e906337708009af0b5f5cdabeeb72d4dc213c9e97974da54fd9acc5
     # via lockfile
-pbs-installer==2026.12.1 \
-    --hash=sha256:501faf7a4bfc7bdbe535fa8090e355eca8bc884cd457021b863645c62fa2dbd4 \
-    --hash=sha256:952c3fea2c76558fca3062ad3e54f45a8412d4e744ab841ec292b0779bed9a59
+pbs-installer==2026.12.10 \
+    --hash=sha256:2ef30f2d5419983c8efcc8fd2b1d43f271827014be7cee65b63c404032c390a3 \
+    --hash=sha256:cc63efaeb807bf4ca3a579ee456673ce9ee7e4655f2b8237b646981c873fc427
     # via
     #   pbs-installer
     #   poetry
@@ -1371,9 +1371,9 @@ rich==15.0.0 \
     --hash=sha256:33bd4ef74232fb73fe9279a257718407f169c09b78a87ad3d296f548e27de0bb \
     --hash=sha256:edd07a4824c6b40189fb7ac9bc4c52536e9780fbbfbddf6f1e2502c31b068c36
     # via twine
-scikit-build-core==1.1.2 \
-    --hash=sha256:7893709119c5ab1be75cd10442383132c9433b9f104dacef5185949efbea7974 \
-    --hash=sha256:7f4f959a467692db50bdd1ea7ce1507f2c7972e6023b753ee302d169bc4cec85
+scikit-build-core==1.2.0 \
+    --hash=sha256:03ee1bc2e82c238fa175a805444f9d1587e0e36fd55243b14486c970d8601826 \
+    --hash=sha256:f9f39809abdf23995bd146995da80372d5304ab74cda4adce2b5ef2d19d114a5
     # via rapidfuzz
 secretstorage==3.5.0 \
     --hash=sha256:0ce65888c0725fcb2c5bc0fdb8e5438eece02c523557ea40ce0703c266248137 \
@@ -1473,9 +1473,9 @@ vcs-versioning==2.6.0 \
     --hash=sha256:22e9159288e2d8bca2fa6f6c31c34c9c66aec157f60e9e526f5d160d2516d60f \
     --hash=sha256:f8bebd1302ebc12e67ceb30fc7dd698ec969414b6fa43b30c3f14ac9b1e72c41
     # via setuptools-scm
-virtualenv==21.17.0 \
-    --hash=sha256:3556e39823d66ebc10ee1bb9e946613b4cec6d0ebc9ee1faa094c266cdeb0143 \
-    --hash=sha256:8d3bca9909065800ebca3eb222c9dbebef2ab01d9512c18c0a995957e827d144
+virtualenv==21.17.3 \
+    --hash=sha256:a914ca41ce500372d067a82ca456f50f337b69052ea92ce6e6fbf960d7a4f67f \
+    --hash=sha256:f5b1a2beba2fcb0c0c2a2eed7ba25af330f213d67b31eb6ffca64a3151fe7997
     # via poetry
 wheel==0.48.0 \
     --hash=sha256:3217dcc807155e45db462d7ef2431f5ddda0d7273b700d05a67b271ceb1287ab \
